@@ -17,6 +17,8 @@
     Restart-Service sshd
     ```
 
+参考: https://www.server-world.info/query?os=Other&p=windows10&f=4
+
 ## 鍵を用いてssh
 - 秘密鍵(一般的に拡張子無しの方の鍵)を用いてsshする
     ```sh
