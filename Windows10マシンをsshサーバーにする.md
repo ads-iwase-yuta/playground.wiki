@@ -9,6 +9,19 @@
 
 参考: https://www.atmarkit.co.jp/ait/articles/1903/28/news005.html
 
+## キーペア作成
+1. ssh-keygenで作成
+    ```sh
+    cd ワークディレクトリはどこでも結果は変わらない
+    ssh-keygen -t rsa -b 4096
+    ```
+2. オプションを指定
+    ```
+    Enter file in which to save the key (~/.ssh/id_rsa): 鍵を置く場所。空白だとデフォルトの場所に置かれる。
+    Enter passphrase (empty for no passphrase): パスフレーズ(空白で設定省略)
+    Enter same passphrase again: パスフレーズ(空白で設定省略)
+    ```
+
 ## 鍵認証を有効化
 1. `C:\ProgramData\ssh\sshd_config` の最後の2行の行頭に `#` をつけてコメントアウトする。
     ```
